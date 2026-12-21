@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "agentlight hook cursor beforeSubmitPrompt",
+        "timeout": 10
+      }
+    ],
+    "afterAgentThought": [
+      {
+        "command": "agentlight hook cursor afterAgentThought",
+        "timeout": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "agentlight hook cursor postToolUse",
+        "timeout": 10
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "agentlight hook cursor afterFileEdit",
+        "timeout": 10
+      }
+    ],
+    "stop": [
+      {
+        "command": "agentlight hook cursor stop",
+        "timeout": 10
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "agentlight hook cursor sessionEnd",
+        "timeout": 10
+      }
+    ]
+  }
+}

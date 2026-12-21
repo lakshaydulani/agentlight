@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "hooks": {
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot userPromptSubmitted",
+        "timeoutSec": 10
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot preToolUse",
+        "timeoutSec": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot postToolUse",
+        "timeoutSec": 10
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot agentStop",
+        "timeoutSec": 10
+      }
+    ],
+    "errorOccurred": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot errorOccurred",
+        "timeoutSec": 10
+      }
+    ],
+    "notification": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot notification",
+        "timeoutSec": 10,
+        "matcher": "permission_prompt|elicitation_dialog"
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "command": "agentlight hook copilot sessionEnd",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

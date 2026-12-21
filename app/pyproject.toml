@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentlight"
+version = "1.0.0"
+description = "USB desktop traffic light showing the status of AI coding agents"
+requires-python = ">=3.11"
+dependencies = ["pyserial>=3.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+agentlight = "agentlight.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentlight*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
